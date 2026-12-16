@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eletriguia - O Guia Definitivo para Eletricistas</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0f172a',
+                        cardDark: '#1e293b',
+                        primary: '#38bdf8',
+                        accent: '#0369a1',
+                        borderDark: '#334155'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-dark text-slate-100 font-sans antialiased">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-dark/80 backdrop-blur-md border-b border-borderDark">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="assets/logo.png" alt="Eletriguia" class="w-60 h-60 object-contain rounded-xl">
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#recursos" class="hover:text-primary transition">Recursos</a>
+                <a href="#orcamentos" class="hover:text-primary transition">Orçamentos & Contratos</a>
+                <a href="#sobre" class="hover:text-primary transition">Sobre</a>
+            </nav>
+            <div>
+                <a href="#download" class="flex items-center gap-3 bg-primary hover:bg-sky-400 text-white font-bold px-5 py-2.5 rounded-xl transition shadow-lg shadow-primary/20 text-sm">
+                    <i class="fa-brands fa-android text-2xl"></i> Baixar Aplicativo
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-44 md:pb-32 relative overflow-hidden">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-cardDark border border-borderDark text-primary text-xs font-semibold">
+                    <i class="fa-solid fa-sparkles"></i> Ferramenta Profissional para Eletricistas
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-tight">
+                    O guia definitivo para o seu <span class="text-primary">trabalho elétrico</span>
+                </h1>
+                <p class="text-slate-400 text-lg leading-relaxed">
+                    Diagnósticos rápidos, criação de orçamentos precisos, geração de contratos em PDF e muito mais direto do seu celular.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#download" class="flex items-center justify-center gap-3 bg-primary hover:bg-sky-400 text-white font-bold px-8 py-4 rounded-2xl transition shadow-xl shadow-primary/20">
+                        <i class="fa-brands fa-android text-xl"></i> Baixar para Android
+                    </a>
+                    <a href="#recursos" class="flex items-center justify-center gap-3 bg-cardDark hover:bg-slate-800 text-white font-semibold px-8 py-4 rounded-2xl border border-borderDark transition">
+                        Ver Recursos
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative flex justify-center">
+                <div class="w-[280px] h-[570px] bg-cardDark rounded-[40px] border-4 border-borderDark p-2 shadow-2xl relative overflow-hidden flex items-center justify-center">
+                    <img src="assets/print.png" alt="Eletriguia App" class="w-full h-full object-cover rounded-[32px]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos -->
+    <section id="recursos" class="py-24 bg-cardDark/50 border-t border-b border-borderDark">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white">Tudo o que você precisa no campo</h2>
+                <p class="text-slate-400">Desenvolvido por quem entende as necessidades diárias de um eletricista profissional.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-cardDark border border-borderDark p-8 rounded-2xl space-y-4 hover:border-primary/50 transition">
+                    <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary text-xl">
+                        <i class="fa-solid fa-magnifying-glass-arrow-right"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Diagnóstico Inteligente</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Encontre rapidamente a causa raiz de falhas e problemas elétricos com passos estruturados de verificação.
+                    </p>
+                </div>
+
+                <div class="bg-cardDark border border-borderDark p-8 rounded-2xl space-y-4 hover:border-primary/50 transition" id="orcamentos">
+                    <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary text-xl">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Orçamentos & Preços</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Receba a sugestão do valor da mão de obra de forma ágil, apresentando orçamentos profissionais para seus clientes.
+                    </p>
+                </div>
+
+                <div class="bg-cardDark border border-borderDark p-8 rounded-2xl space-y-4 hover:border-primary/50 transition">
+                    <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary text-xl">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Contratos em PDF</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Gere contratos de prestação de serviço seguros e formate ordens de serviço direto do aplicativo, com envio pelo whatsapp.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section id="download" class="py-24 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8 relative z-10">
+            <div class="w-16 h-16 rounded-2xl bg-primary flex items-center justify-center text-white text-3xl mx-auto shadow-xl shadow-primary/20">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h2 class="text-3xl md:text-5xl font-black text-white">Pronto para elevar o nível do seu trabalho?</h2>
+            <p class="text-slate-400 text-lg max-w-xl mx-auto">
+                Baixe agora o Eletriguia e tenha a ferramenta perfeita no seu bolso a qualquer momento.
+            </p>
+            <div class="flex justify-center pt-4">
+                <a href="https://play.google.com/store/apps/details?id=com.abdalazard.eletriguia" target="_blank" class="flex items-center gap-3 bg-primary hover:bg-sky-400 text-white font-bold px-8 py-4 rounded-2xl transition shadow-xl shadow-primary/20 text-lg">
+                    <i class="fa-brands fa-android text-2xl"></i> Baixe na Playstore
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre o Criador -->
+    <section id="sobre" class="py-24 bg-cardDark/30 border-t border-borderDark">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white">Quem faz</h2>
+                <p class="text-slate-400">Criado por quem vive a rotina de estudos e campo profissional.</p>
+            </div>
+            <div class="bg-cardDark border border-borderDark p-8 md:p-12 rounded-3xl grid md:grid-cols-3 gap-8 items-center">
+                <div class="flex justify-center">
+                    <img src="https://avatars.githubusercontent.com/u/41751130?v=4" alt="Vinicius Abdala" class="w-32 h-32 rounded-2xl object-cover border-2 border-primary/30 shadow-xl">
+                </div>
+                <div class="md:col-span-2 space-y-4">
+                    <h3 class="text-2xl font-bold text-white">Vinicius Abdala</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Desenvolvedor e entusiasta de soluções práticas. Cansado de lidar com processos manuais e complexos, criou o Eletriguia para resolver um problema simples: diagnósticos rápidos, orçamentos claros e contratos seguros na palma da mão — sem interrupção.
+                    </p>
+                    <div>
+                        <a href="https://linkedin.com/in/viniciusabdala10" target="_blank" class="inline-flex items-center gap-2 text-primary hover:text-sky-400 font-semibold text-sm transition">
+                            <i class="fa-brands fa-linkedin text-lg"></i> Conectar no LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-borderDark text-center text-sm text-slate-500">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between">
+            <div class="flex items-center gap-2">
+                <img src="assets/logo.png" alt="Eletriguia" class="w-60 h-60 object-contain rounded">
+            </div>
+            <div class="flex items-center gap-6 text-sm">
+                <a href="privacidade.html" class="hover:text-primary transition">Privacidade</a>
+                <a href="termos.html" class="hover:text-primary transition">Termos de Uso</a>
+                <a href="https://linkedin.com/in/viniciusabdala10" target="_blank" class="hover:text-primary transition">LinkedIn</a>
+            </div>
+            <p>&copy; 2026 Eletriguia. Feito por <a href="https://linkedin.com/in/viniciusabdala10" target="_blank" class="text-primary hover:underline">Vinicius Abdala</a>.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
